@@ -31,9 +31,9 @@ dependencies = [
     "ray[default]==2.49.2",
     "fsspec>=2024.0.0",
     "numpy>=1.24.0",
-    "pyarrow>=14.0.0",
+    "pyarrow>=25.0.1",
     "xxhash>=3.4.0",
-    "transformers>=4.36.0",
+    "transformers>=5.5.0",
     "huggingface_hub>=0.20.0",
     "datasets>=2.14.0",  # Required for ray.data.from_huggingface
     "pyyaml>=6.0",
@@ -51,7 +51,7 @@ gcs = ["gcsfs>=2024.0.0"]
 sentencepiece = ["sentencepiece>=0.2.0"]
 xenna = ["cosmos-xenna"]
 dev = [
-    "pytest>=7.0.0",
+    "pytest>=9.1.1",
     "pytest-cov>=4.0.0",
     "mypy>=1.0.0",
     "ruff>=0.1.0",
@@ -114,7 +114,7 @@ package = true
 
 [dependency-groups]
 dev = [
-    "pytest>=9.0.2",
+    "pytest>=9.1.1",
 ]
 run = [
     "nemo-run>=0.4.0",
