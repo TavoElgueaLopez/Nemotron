@@ -19,7 +19,7 @@ dependencies = [
     "pillow",
     "requests",
     # Transformers for self-hosted models
-    "transformers>=4.47.1,<5.0.0",
+    "transformers>=4.47.1,<6.0.0",
     "accelerate",
     # Template engine for safety prompts
     "jinja2",
